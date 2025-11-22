@@ -1,0 +1,22 @@
+# Dependencias para el Proyecto de Speed Dating - PARTE 2
+# Ejecutar: pip install -r requirements.txt
+
+# Análisis de datos
+pandas>=1.5.0
+numpy>=1.23.0
+
+# Visualización
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# Machine Learning
+scikit-learn>=1.2.0
+
+# Reglas de Asociación
+mlxtend>=0.21.0
+
+# Simulación
+pygame>=2.1.0
+
+# Utilidades
+openpyxl>=3.0.0
